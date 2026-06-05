@@ -1,5 +1,5 @@
 [package]
 name = "soroban-escrow-vault"
-version = "0.3.3"
+version = "0.4.4"
 edition = "2021"
 description = "Milestone-based escrow smart contract workspace for Stellar Soroban"
