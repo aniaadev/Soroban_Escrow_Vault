@@ -1,5 +1,5 @@
 pub fn project_rev() -> u32 {
-    7
+    8
 }
 
 pub fn validate_amount(amount: i128) -> Result<i128, &'static str> {
